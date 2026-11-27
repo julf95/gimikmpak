@@ -2634,9 +2634,9 @@ function startGoldDust() {
             // GOLDEN GLOW
             ctx.beginPath();
 
-            ctx.fillStyle = `rgba(255, 190, 55, ${p.opacity})`;
+            ctx.fillStyle = `rgba(0, 35, 100, ${p.opacity})`;
 
-            ctx.shadowColor = "rgba(255, 170, 20, 0.9)";
+            ctx.shadowColor = "rgba(0, 70, 180, 0.9)";
             ctx.shadowBlur = p.size * 7;
 
             ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
@@ -2646,7 +2646,7 @@ function startGoldDust() {
             // BRIGHT PARTICLE CENTRE
             ctx.beginPath();
 
-            ctx.fillStyle = `rgba(255, 245, 190, ${p.opacity})`;
+            ctx.fillStyle = `rgba(80, 150, 255, ${p.opacity})`;
 
             ctx.arc(
                 p.x,
